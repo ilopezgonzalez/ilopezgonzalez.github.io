@@ -58,7 +58,7 @@ body {
 }
 
 .navigation a:hover {
-    color: #8AAE12;
+    color: #5C7500;
 }
 
 
@@ -78,7 +78,7 @@ body {
 .hero-eyebrow {
     font-size: 12px;
     letter-spacing: 2px;
-    color: #77776F;
+    color: #66665F;
     margin-bottom: 25px;
 }
 
@@ -160,7 +160,7 @@ body {
 }
 
 .section-heading p {
-    color: #77776F;
+    color: #66665F;
     font-size: 12px;
     letter-spacing: 2px;
     margin-bottom: 15px;
@@ -200,7 +200,7 @@ body {
 
 .about-item > h3 {
     font-size: 18px;
-    color: #A0A097;
+    color: #66665F;
 }
 
 .about-item h4 {
@@ -213,7 +213,6 @@ body {
     color: #66665F;
     line-height: 1.8;
     margin-bottom: 15px;
-    text-align: justify;
     max-width: 850px;
 }
 
@@ -274,7 +273,7 @@ body {
 
 .tech-item span {
     font-size: 11px;
-    color: #77776F;
+    color: #66665F;
     margin-top: 6px;
 }
 
@@ -300,7 +299,7 @@ body {
 }
 
 .learning-heading p {
-    color: #77776F;
+    color: #66665F;
     font-size: 12px;
     letter-spacing: 2px;
 }
@@ -403,6 +402,7 @@ body {
     overflow: hidden;
     border-radius: 27px;
     background-color: #FFFFFF;
+    touch-action: pan-y;
 }
 
 /* Screenshots */
@@ -433,42 +433,6 @@ body {
     visibility: visible;
     z-index: 2;
     transform: translateX(0);
-}
-
-/* Entrada desde la derecha */
-
-.carousel-image.enter-right {
-    opacity: 0;
-    visibility: visible;
-    z-index: 2;
-    transform: translateX(35px) scale(1.06);
-}
-
-/* Entrada desde la izquierda */
-
-.carousel-image.enter-left {
-    opacity: 0;
-    visibility: visible;
-    z-index: 2;
-    transform: translateX(-35px) scale(1.06);
-}
-
-/* Salida hacia la izquierda */
-
-.carousel-image.exit-left {
-    opacity: 0;
-    visibility: visible;
-    z-index: 1;
-    transform: translateX(-35px) scale(0.96);
-}
-
-/* Salida hacia la derecha */
-
-.carousel-image.exit-right {
-    opacity: 0;
-    visibility: visible;
-    z-index: 1;
-    transform: translateX(35px) scale(0.96);
 }
 
 /* Smartphone camera */
@@ -516,22 +480,33 @@ body {
 .carousel-indicators {
     display: flex;
     justify-content: center;
-    gap: 10px;
-    padding: 10px 0 35px;
+    gap: 2px;
+    padding: 2px 0 28px;
 }
 
 .carousel-dot {
-    width: 9px;
-    height: 9px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     padding: 0;
     border: none;
     border-radius: 50%;
-    background-color: #77776F;
+    background-color: transparent;
     cursor: pointer;
+}
+
+.carousel-dot::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #77776F;
     transition: all 0.3s ease;
 }
 
-.carousel-dot.active {
+.carousel-dot.active::before {
     background-color: #C4F13A;
     transform: scale(1.2);
 }
@@ -596,38 +571,6 @@ body {
     letter-spacing: 1px;
 }
 
-.other-projects {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-}
-
-.project-card {
-    border: 1px solid #DDDED5;
-    padding: 35px;
-    min-height: 220px;
-}
-
-.project-card > span {
-    color: #77776F;
-    font-size: 11px;
-    letter-spacing: 1px;
-}
-
-.project-card h3 {
-    font-size: 28px;
-    margin: 30px 0 15px;
-}
-
-.project-card h3 span {
-    color: #C4F13A;
-}
-
-.project-card p {
-    color: #77776F;
-    font-size: 14px;
-}
-
 
 /* ==============================
    CONTACT
@@ -645,7 +588,7 @@ body {
 }
 
 .contact-eyebrow {
-    color: #77776F;
+    color: #66665F;
     font-size: 11px;
     letter-spacing: 2px;
     margin-bottom: 25px;
@@ -696,7 +639,7 @@ body {
 }
 
 .contact-link:hover {
-    color: #8AAE12;
+    color: #5C7500;
 }
 
 
@@ -709,7 +652,7 @@ body {
     justify-content: space-between;
     padding: 25px 7%;
     border-top: 1px solid #DDDED5;
-    color: #77776F;
+    color: #66665F;
     font-size: 10px;
     letter-spacing: 1px;
 }
@@ -784,13 +727,6 @@ body {
     .learning-section {
         padding: 25px;
         margin-top: 45px;
-    }
-
-
-    /* Projects */
-
-    .other-projects {
-        grid-template-columns: 1fr;
     }
 
 

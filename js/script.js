@@ -77,7 +77,9 @@ function showSlide(index, direction) {
 
     // Actualizar indicadores
     carouselDots[currentSlide].classList.remove('active');
+    carouselDots[currentSlide].removeAttribute('aria-current');
     carouselDots[nextIndex].classList.add('active');
+    carouselDots[nextIndex].setAttribute('aria-current', 'true');
 
     currentSlide = nextIndex;
 
@@ -138,6 +140,44 @@ if (
             showSlide(index, direction);
 
         });
+
+    });
+
+    // Deslizar con el dedo
+    const phoneScreen = document.querySelector('.phone-screen');
+    const swipeThreshold = 40;
+    let touchStartX = null;
+    let touchStartY = null;
+
+    phoneScreen.addEventListener('touchstart', (event) => {
+
+        touchStartX = event.touches[0].clientX;
+        touchStartY = event.touches[0].clientY;
+
+    }, { passive: true });
+
+    phoneScreen.addEventListener('touchend', (event) => {
+
+        if (touchStartX === null) return;
+
+        const deltaX = event.changedTouches[0].clientX - touchStartX;
+        const deltaY = event.changedTouches[0].clientY - touchStartY;
+
+        touchStartX = null;
+
+        // Ignorar toques cortos y desplazamientos verticales
+        if (
+            Math.abs(deltaX) < swipeThreshold ||
+            Math.abs(deltaX) < Math.abs(deltaY)
+        ) {
+            return;
+        }
+
+        if (deltaX < 0) {
+            showSlide(currentSlide + 1, 'next');
+        } else {
+            showSlide(currentSlide - 1, 'prev');
+        }
 
     });
 
