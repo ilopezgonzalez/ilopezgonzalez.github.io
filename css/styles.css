@@ -570,6 +570,65 @@ body {
     font-size: 10px;
     letter-spacing: 1px;
 }
+.other-projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #DDDED5;
+    padding: 35px;
+}
+
+.project-card > span {
+    color: #66665F;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.project-card h3 {
+    font-size: 28px;
+    margin: 30px 0 15px;
+    overflow-wrap: anywhere;
+}
+
+.project-card h3 span {
+    color: #C4F13A;
+}
+
+.project-card p {
+    color: #66665F;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.project-card .project-technologies {
+    margin-bottom: 30px;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: auto;
+}
+
+.project-links a {
+    color: #171717;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+    border-bottom: 2px solid #C4F13A;
+    padding-bottom: 7px;
+}
+
+.project-links a:hover {
+    color: #5C7500;
+}
 
 
 /* ==============================
@@ -727,6 +786,13 @@ body {
     .learning-section {
         padding: 25px;
         margin-top: 45px;
+    }
+
+
+    /* Projects */
+
+    .other-projects {
+        grid-template-columns: 1fr;
     }
 
 
