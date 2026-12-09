@@ -138,7 +138,21 @@ body {
     color: #F5F4ED;
 }
 
-.visual-content p:first-child {
+/* Degradado de gris oscuro a blanco, y el acento al final */
+
+.visual-content p:nth-child(1) {
+    color: #55554E;
+}
+
+.visual-content p:nth-child(2) {
+    color: #8E8E85;
+}
+
+.visual-content p:nth-child(3) {
+    color: #F5F4ED;
+}
+
+.visual-content p:nth-child(4) {
     color: #C4F13A;
 }
 
