@@ -266,11 +266,6 @@ body {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    transition: transform 0.3s;
-}
-
-.tech-item:hover {
-    transform: translateY(-5px);
 }
 
 .tech-item img {
@@ -278,11 +273,45 @@ body {
     height: 55px;
     object-fit: contain;
     margin-bottom: 15px;
+    transition: filter 0.4s ease, opacity 0.4s ease;
 }
 
 .tech-item p {
+    padding-bottom: 5px;
     font-size: 13px;
     font-weight: bold;
+    background: linear-gradient(#C4F13A, #C4F13A) no-repeat left bottom / 0 2px;
+    transition: background-size 0.4s ease;
+}
+
+/* Efecto al pasar el ratón: solo en dispositivos con ratón,
+   para que en el móvil los iconos se vean siempre a color */
+
+@media (hover: hover) {
+
+    .tech-item img {
+        filter: grayscale(1);
+        opacity: 0.65;
+    }
+
+    .tech-item:hover img {
+        filter: none;
+        opacity: 1;
+    }
+
+    .tech-item:hover p {
+        background-size: 100% 2px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tech-item img,
+    .tech-item p {
+        transition: none;
+    }
+
 }
 
 .tech-item span {
