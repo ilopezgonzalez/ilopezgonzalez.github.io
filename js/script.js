@@ -21,24 +21,19 @@ const animationDuration = 600;
 
 function showSlide(index, direction) {
 
-    if (
-        isAnimating ||
-        carouselImages.length === 0 ||
-        carouselImages.length !== carouselDots.length
-    ) {
+    if (isAnimating || carouselImages.length <= 1) {
         return;
     }
-
-    if (index === currentSlide) return;
-
-    isAnimating = true;
-
-    const currentImage = carouselImages[currentSlide];
 
     // Cálculo circular
     const nextIndex =
         (index + carouselImages.length) % carouselImages.length;
 
+    if (nextIndex === currentSlide) return;
+
+    isAnimating = true;
+
+    const currentImage = carouselImages[currentSlide];
     const nextImage = carouselImages[nextIndex];
 
     // Limpiar clases de la captura entrante
@@ -76,10 +71,14 @@ function showSlide(index, direction) {
     nextImage.style.opacity = '1';
 
     // Actualizar indicadores
-    carouselDots[currentSlide].classList.remove('active');
-    carouselDots[currentSlide].removeAttribute('aria-current');
-    carouselDots[nextIndex].classList.add('active');
-    carouselDots[nextIndex].setAttribute('aria-current', 'true');
+    if (carouselDots[currentSlide]) {
+        carouselDots[currentSlide].classList.remove('active');
+        carouselDots[currentSlide].removeAttribute('aria-current');
+    }
+    if (carouselDots[nextIndex]) {
+        carouselDots[nextIndex].classList.add('active');
+        carouselDots[nextIndex].setAttribute('aria-current', 'true');
+    }
 
     currentSlide = nextIndex;
 
@@ -109,8 +108,7 @@ function showSlide(index, direction) {
 ============================== */
 
 if (
-    carouselImages.length > 0 &&
-    carouselImages.length === carouselDots.length &&
+    carouselImages.length > 1 &&
     prevButton &&
     nextButton
 ) {
@@ -131,6 +129,7 @@ if (
 
     // Indicadores
     carouselDots.forEach((dot, index) => {
+        if (index >= carouselImages.length) return;
 
         dot.addEventListener('click', () => {
 
@@ -149,36 +148,38 @@ if (
     let touchStartX = null;
     let touchStartY = null;
 
-    phoneScreen.addEventListener('touchstart', (event) => {
+    if (phoneScreen) {
+        phoneScreen.addEventListener('touchstart', (event) => {
 
-        touchStartX = event.touches[0].clientX;
-        touchStartY = event.touches[0].clientY;
+            touchStartX = event.touches[0].clientX;
+            touchStartY = event.touches[0].clientY;
 
-    }, { passive: true });
+        }, { passive: true });
 
-    phoneScreen.addEventListener('touchend', (event) => {
+        phoneScreen.addEventListener('touchend', (event) => {
 
-        if (touchStartX === null) return;
+            if (touchStartX === null) return;
 
-        const deltaX = event.changedTouches[0].clientX - touchStartX;
-        const deltaY = event.changedTouches[0].clientY - touchStartY;
+            const deltaX = event.changedTouches[0].clientX - touchStartX;
+            const deltaY = event.changedTouches[0].clientY - touchStartY;
 
-        touchStartX = null;
+            touchStartX = null;
 
-        // Ignorar toques cortos y desplazamientos verticales
-        if (
-            Math.abs(deltaX) < swipeThreshold ||
-            Math.abs(deltaX) < Math.abs(deltaY)
-        ) {
-            return;
-        }
+            // Ignorar toques cortos y desplazamientos verticales
+            if (
+                Math.abs(deltaX) < swipeThreshold ||
+                Math.abs(deltaX) < Math.abs(deltaY)
+            ) {
+                return;
+            }
 
-        if (deltaX < 0) {
-            showSlide(currentSlide + 1, 'next');
-        } else {
-            showSlide(currentSlide - 1, 'prev');
-        }
+            if (deltaX < 0) {
+                showSlide(currentSlide + 1, 'next');
+            } else {
+                showSlide(currentSlide - 1, 'prev');
+            }
 
-    });
+        });
+    }
 
 }
