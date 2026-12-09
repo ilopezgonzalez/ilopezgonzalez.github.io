@@ -19,6 +19,19 @@ body {
     font-family: Arial, sans-serif;
 }
 
+/* Todos los párrafos justificados, con guiones automáticos para evitar huecos grandes */
+
+p {
+    text-align: justify;
+    hyphens: auto;
+}
+
+/* Excepciones: textos cortos que van centrados */
+
+.tech-item p {
+    text-align: center;
+}
+
 
 /* ==============================
    HEADER
@@ -574,8 +587,17 @@ body {
    PROJECT INFO
 ============================== */
 
+/* El bloque toma el ancho de la línea más larga (tagline o "Una solución...")
+   y la descripción se ajusta a ese mismo ancho */
+
 .project-info {
-    max-width: 750px;
+    width: fit-content;
+    max-width: 100%;
+}
+
+.project-info > p:last-of-type {
+    width: 0;
+    min-width: 100%;
 }
 
 .project-tagline {
@@ -598,6 +620,7 @@ body {
     color: #C2C2B9;
     line-height: 1.8;
     margin-bottom: 15px;
+    hyphens: manual;
 }
 
 .project-technologies {
