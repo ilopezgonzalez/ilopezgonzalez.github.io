@@ -6,22 +6,22 @@
 
     <meta
       name="description"
-      content="Portfolio profesional de Nacho López, desarrollador de software en formación con orientación Full Stack."
+      content="Portfolio profesional de Ignacio López, desarrollador de software recién titulado con orientación Full Stack."
     />
 
-    <meta name="author" content="Nacho López" />
+    <meta name="author" content="Ignacio López" />
 
-    <title>Nacho López | Junior Developer</title>
+    <title>Ignacio López | Junior Developer</title>
 
-    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="img/favicon.svg?v=2" type="image/svg+xml" />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
     <meta property="og:url" content="https://ilopezgonzalez.github.io/" />
-    <meta property="og:title" content="Nacho López | Junior Developer" />
+    <meta property="og:title" content="Ignacio López | Junior Developer" />
     <meta
       property="og:description"
-      content="Portfolio profesional de Nacho López, desarrollador de software en formación con orientación Full Stack."
+      content="Portfolio profesional de Ignacio López, desarrollador de software recién titulado."
     />
     <meta
       property="og:image"
@@ -31,13 +31,13 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <link rel="stylesheet" href="css/styles.css?v=10" />
+    <link rel="stylesheet" href="css/styles.css?v=28" />
   </head>
 
   <body>
     <!-- HEADER -->
     <header class="header">
-      <a href="#" class="logo">NL<span>.</span>DEV</a>
+      <a href="#" class="logo">IL<span>.</span>DEV</a>
 
       <nav class="navigation">
         <a href="#about">ABOUT ME</a>
@@ -55,7 +55,9 @@
 
           <h1>Junior Developer<span>.</span></h1>
 
-          <h2>Hola, soy Nacho López<span>.</span></h2>
+          <p class="hero-stack">Java · Android · Angular · SQL</p>
+
+          <h2>Hola, soy Ignacio López<span>.</span></h2>
 
           <p class="hero-description">
             Desarrollador de aplicaciones multiplataforma recién titulado,
@@ -63,7 +65,35 @@
             mundo del software.
           </p>
 
-          <a href="#work" class="hero-button"> VER PROYECTOS ↗ </a>
+          <div class="hero-actions">
+            <a href="#work" class="hero-button"> VER PROYECTOS </a>
+
+            <a
+              href="docs/CV-Ignacio-Lopez.pdf"
+              class="hero-button hero-button-secondary"
+              download
+            >
+              DESCARGAR CV
+            </a>
+
+            <a
+              href="https://github.com/ilopezgonzalez"
+              class="hero-button hero-button-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GITHUB
+            </a>
+
+            <a
+              href="https://es.linkedin.com/in/jose-ignacio-lopez-gonzalez-09454642"
+              class="hero-button hero-button-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LINKEDIN
+            </a>
+          </div>
         </div>
 
         <div class="hero-visual">
@@ -83,7 +113,7 @@
       <!-- ABOUT ME -->
       <section class="about" id="about">
         <div class="section-heading">
-          <p>GET TO KNOW ME</p>
+          <p>UN POCO SOBRE MÍ</p>
           <h2>ABOUT ME<span>.</span></h2>
         </div>
 
@@ -91,80 +121,97 @@
           <article class="about-item">
             <h3>01</h3>
 
-            <div>
-              <h4>DE DÓNDE VENGO</h4>
+            <details>
+              <summary><h4>DE DÓNDE VENGO</h4></summary>
 
               <p>
-                Antes de entrar en el sector tecnológico, trabajé durante 15
-                años en un centro de menores con problemas de salud mental y
-                adicciones. En un entorno de alta exigencia, mi día a día se
-                basaba en la coordinación con equipos multidisciplinares, la
-                toma de decisiones bajo presión y la gestión eficaz de
-                situaciones críticas, además de la parte más social como es la
-                atención a las necesidades de los usuarios.
+                Antes de orientar mi carrera hacia la tecnología, desarrollé una
+                trayectoria profesional de 15 años en un centro de menores con
+                problemas de salud mental y adicciones, trabajando en
+                situaciones complejas que requerían responsabilidad,
+                coordinación y toma de decisiones.
               </p>
 
               <p>
-                Esa etapa consolidó mi liderazgo operativo, mi capacidad para
-                alinear personas con distintos perfiles y mi orientación a
-                resultados cuando el margen de error y la improvisación son
-                mínimos.
+                También ejercí durante seis años como técnico de fútbol en las
+                categorías inferiores de un club profesional, coordinando el
+                trabajo de jugadores, familias y profesionales con objetivos
+                compartidos.
               </p>
-            </div>
+
+              <p>
+                Estas experiencias han definido mi forma de trabajar y me han
+                aportado habilidades que hoy traslado al desarrollo de software:
+                capacidad de adaptación, comunicación, compromiso y trabajo en
+                equipo.
+              </p>
+            </details>
           </article>
 
           <article class="about-item">
             <h3>02</h3>
 
-            <div>
-              <h4>DÓNDE ESTOY</h4>
+            <details>
+              <summary><h4>DÓNDE ESTOY</h4></summary>
 
               <p>
-                Recién titulado en Desarrollo de Aplicaciones Multiplataforma
-                (DAM), he orientado mi carrera hacia la creación de software
-                robusto, funcional y mantenible.
+                Tras finalizar el ciclo de Desarrollo de Aplicaciones
+                Multiplataforma (DAM), he orientado mi trayectoria profesional
+                hacia el desarrollo de software, con interés en crear soluciones
+                funcionales, robustas y mantenibles.
               </p>
 
               <p>
-                En esta etapa he trabajado con lenguajes como
-                <strong>Java</strong>, <strong>Python</strong>, tecnologías web
-                y bases de datos, combinando el aprendizaje técnico con el
-                desarrollo de proyectos prácticos listos para escalar en un
-                entorno profesional. En combinación con mi pasado laboral he
-                desarrollado algunas aplicaciones que facilitan el trabajo
-                diario en dicho sector, además de enfocarlas a un perfil un poco
-                más comercial.
+                He trabajado con tecnologías como <strong>Java</strong>,
+                <strong>Python</strong>, desarrollo web y bases de datos,
+                aplicando estos conocimientos en proyectos propios y académicos.
               </p>
-            </div>
+
+              <p>
+                Mi experiencia anterior también me permite comprender las
+                necesidades de otros sectores y valorar la importancia de
+                desarrollar herramientas que simplifiquen procesos y aporten
+                soluciones prácticas.
+              </p>
+            </details>
           </article>
 
           <article class="about-item">
             <h3>03</h3>
 
-            <div>
-              <h4>HACIA DÓNDE VOY</h4>
+            <details open>
+              <summary><h4>HACIA DÓNDE VOY</h4></summary>
 
               <p>
-                Busco incorporarme a un equipo tecnológico donde pueda seguir
-                creciendo a nivel técnico, aportar rigor desde el primer día y
-                asumir cada vez mayor responsabilidad en el desarrollo y
-                evolución de los proyectos.
+                Busco incorporarme a un equipo tecnológico donde seguir
+                creciendo como desarrollador, aportar mis conocimientos y
+                experiencia, y asumir nuevos retos y responsabilidades.
               </p>
 
               <p>
-                Mi objetivo es contribuir a construir software bien pensado y
-                aportar criterio, estabilidad y capacidad de colaboración para
-                que cada entrega avance con solidez.
+                Quiero participar en proyectos donde la calidad técnica, la
+                colaboración y la mejora continua sean fundamentales,
+                contribuyendo al desarrollo y evolución de soluciones
+                tecnológicas útiles.
               </p>
-            </div>
+            </details>
           </article>
+        </div>
+
+        <div class="about-languages">
+          <h4>IDIOMAS</h4>
+          <ul>
+            <li><strong>Español</strong> nativo</li>
+            <li><strong>Inglés</strong> nivel medio</li>
+            <li><strong>Portugués</strong> nivel medio</li>
+          </ul>
         </div>
       </section>
 
       <!-- TECH STACK -->
       <section class="stack" id="stack">
         <div class="section-heading">
-          <p>TOOLS & TECHNOLOGIES</p>
+          <p>MI ENTORNO TECNOLÓGICO</p>
           <h2>TECH STACK<span>.</span></h2>
         </div>
 
@@ -187,6 +234,14 @@
                 alt="Python"
               />
               <p>Python</p>
+            </div>
+
+            <div class="tech-item">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg"
+                alt="TypeScript"
+              />
+              <p>TypeScript</p>
             </div>
           </div>
         </div>
@@ -218,6 +273,37 @@
                 alt="JavaScript"
               />
               <p>JavaScript</p>
+            </div>
+
+            <div class="tech-item">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/angular/angular-original.svg"
+                alt="Angular"
+              />
+              <p>Angular</p>
+            </div>
+
+            <div class="tech-item">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/bootstrap/bootstrap-original.svg"
+                alt="Bootstrap"
+              />
+              <p>Bootstrap</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- MOBILE DEVELOPMENT -->
+        <div class="tech-category">
+          <h3>Desarrollo móvil</h3>
+
+          <div class="tech-grid">
+            <div class="tech-item">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/android/android-original.svg"
+                alt="Android"
+              />
+              <p>Android</p>
             </div>
           </div>
         </div>
@@ -253,37 +339,6 @@
           </div>
         </div>
 
-        <!-- DEVELOPMENT TOOLS -->
-        <div class="tech-category">
-          <h3>Entornos y herramientas</h3>
-
-          <div class="tech-grid">
-            <div class="tech-item">
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/netbeans/netbeans-original.svg"
-                alt="NetBeans"
-              />
-              <p>NetBeans</p>
-            </div>
-
-            <div class="tech-item">
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/visualstudio/visualstudio-original.svg"
-                alt="Visual Studio"
-              />
-              <p>Visual Studio</p>
-            </div>
-
-            <div class="tech-item">
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg"
-                alt="Visual Studio Code"
-              />
-              <p>VS Code</p>
-            </div>
-          </div>
-        </div>
-
         <!-- VERSION CONTROL -->
         <div class="tech-category">
           <h3>Control de versiones</h3>
@@ -311,8 +366,6 @@
         <div class="learning-section">
           <div class="learning-heading">
             <h3>Ampliando conocimientos<span>.</span></h3>
-
-            <p>CURRENTLY LEARNING</p>
           </div>
 
           <div class="tech-grid">
@@ -343,14 +396,14 @@
       <!-- SELECTED WORK -->
       <section class="work" id="work">
         <div class="section-heading">
-          <p>WHAT I'VE BEEN WORKING ON</p>
+          <p>DE LA IDEA AL CÓDIGO</p>
           <h2>SELECTED WORK<span>.</span></h2>
         </div>
 
         <!-- FEATURED PROJECT -->
         <article class="featured-project">
           <div class="project-header">
-            <span>01 / FEATURED PROJECT</span>
+            <span>01 / PROYECTO DESTACADO</span>
             <span>ANDROID</span>
           </div>
 
@@ -376,7 +429,6 @@
               <div class="phone-camera"></div>
 
               <div class="phone-screen">
-
                 <!-- ¡¡¡AQUI ES DONDE SE AÑADEN LAS CAPTURAS AL CARRUSEL DE FOTOS!!! -->
                 <!-- ¡¡¡ADEMAS SE TIENE QUE AÑADIR UN PUNTO DEBAJO (LIN:407) DEL TLF POR CADA UNA NUEVA!!!-->
                 <img
@@ -429,7 +481,7 @@
 
                 <img
                   src="img/micartasegura/resultado-filtrado.png?v=2"
-                  alt="Resultado tras filtras alérgenos"
+                  alt="Resultado tras filtrar alérgenos"
                   class="carousel-image"
                 />
               </div>
@@ -487,7 +539,7 @@
             <button
               class="carousel-dot"
               type="button"
-              aria-label="Mostrar septima captura"
+              aria-label="Mostrar séptima captura"
             ></button>
 
             <button
@@ -518,18 +570,114 @@
               necesidades del usuario.
             </p>
 
+            <p class="project-degree">
+              Proyecto de Fin de CFGS – Desarrollo de Aplicaciones
+              Multiplataforma
+            </p>
+
             <div class="project-technologies">
               <span>JAVA</span>
               <span>ANDROID</span>
               <span>MYSQL</span>
             </div>
           </div>
+
+          <details class="project-details featured-details">
+            <summary>DETALLES TÉCNICOS</summary>
+
+            <div class="details-grid">
+              <div>
+                <h4>Alcance</h4>
+                <ul>
+                  <li>
+                    Proyecto individual: idea, justificación y desarrollo.
+                  </li>
+                  <li>Código privado.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Roles</h4>
+                <ul>
+                  <li>
+                    Cliente: consulta los platos sin necesidad de cuenta y marca
+                    sus alergias al verlos.
+                  </li>
+                  <li>
+                    Restaurante: actualiza sus platos con una cuenta propia.
+                  </li>
+                  <li>
+                    Administrador: da de alta los restaurantes y crea sus
+                    cuentas.
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4>Datos</h4>
+                <ul>
+                  <li>
+                    MySQL con las tablas restaurante, plato, categoria, alergeno
+                    y plato_alergeno.
+                  </li>
+                  <li>
+                    Relación muchos a muchos entre platos y alérgenos mediante
+                    plato_alergeno.
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4>El reto principal</h4>
+                <ul>
+                  <li>
+                    El filtro oculta los platos con los alérgenos marcados. Como
+                    su número varía, la consulta se construye de forma dinámica,
+                    con un parámetro por cada alérgeno seleccionado.
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4>Proyección</h4>
+                <ul>
+                  <li>
+                    Diseñada para poder crecer e integrarse con servicios
+                    externos.
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4>Próximos pasos</h4>
+                <ul>
+                  <li>
+                    Sustituir la conexión directa a la base de datos por una
+                    API.
+                  </li>
+                  <li>Reforzar el almacenamiento de contraseñas.</li>
+                  <li>Distinguir entre alérgenos y trazas.</li>
+                  <li>Integración con APIs de otras plataformas.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
         </article>
 
         <!-- OTHER PROJECTS -->
         <div class="other-projects">
           <article class="project-card">
             <span>02 / WEB APP</span>
+
+            <a
+              class="project-shot"
+              href="https://ilopezgonzalez.github.io/NutriCheck/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="img/proyectos/nutricheck.jpg"
+                alt="Resultados de búsqueda de galletas en NutriCheck"
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+            </a>
 
             <h3>NutriCheck<span>.</span></h3>
 
@@ -545,6 +693,83 @@
               <span>CSS3</span>
             </div>
 
+            <details class="project-details">
+              <summary>DETALLES TÉCNICOS</summary>
+
+              <h4>Organización</h4>
+              <ul>
+                <li>
+                  Un servicio concentra las llamadas a la API y la evaluación de
+                  alérgenos; el componente gestiona el estado de la interfaz.
+                </li>
+                <li>
+                  Modelos TypeScript distintos para la respuesta de la API y
+                  para el producto que usa la aplicación.
+                </li>
+                <li>
+                  Estado con signals y computed, y detección de cambios OnPush.
+                </li>
+              </ul>
+
+              <h4>Datos de la API</h4>
+              <ul>
+                <li>
+                  Solo se piden los campos necesarios y cada producto se
+                  normaliza antes de mostrarlo.
+                </li>
+                <li>
+                  Búsqueda con espera de 450 ms al escribir, que cancela la
+                  petición anterior.
+                </li>
+                <li>
+                  Caché en memoria de las últimas 50 consultas y carga por
+                  páginas.
+                </li>
+              </ul>
+
+              <h4>Errores y tiempos de espera</h4>
+              <ul>
+                <li>Límite de 15 segundos por búsqueda.</li>
+                <li>
+                  Hasta 4 reintentos con espera creciente, solo ante fallos
+                  temporales.
+                </li>
+                <li>
+                  Mensaje distinto según la causa, y si falla un supermercado se
+                  muestran los demás.
+                </li>
+              </ul>
+
+              <h4>Filtrado y comparación</h4>
+              <ul>
+                <li>
+                  Cada producto se clasifica como apto, con trazas, con
+                  alérgenos o sin información suficiente.
+                </li>
+                <li>
+                  Filtros independientes para ocultar cada nivel de riesgo.
+                </li>
+                <li>
+                  Comparador de hasta 3 productos que destaca el mejor valor de
+                  cada nutriente.
+                </li>
+              </ul>
+
+              <h4>Decisiones técnicas</h4>
+              <ul>
+                <li>
+                  La API solo combina tiendas con "y", así que se consulta cada
+                  supermercado en paralelo, se intercalan los resultados y se
+                  eliminan duplicados.
+                </li>
+                <li>
+                  Open Food Facts es colaborativa y tiene fichas incompletas: si
+                  un producto no declara alérgenos ni ingredientes, no se
+                  muestra como apto.
+                </li>
+              </ul>
+            </details>
+
             <div class="project-links">
               <a
                 href="https://ilopezgonzalez.github.io/NutriCheck/"
@@ -552,7 +777,7 @@
                 rel="noopener noreferrer"
                 aria-label="Demo de NutriCheck"
               >
-                VER DEMO ↗
+                VER DEMO
               </a>
 
               <a
@@ -561,13 +786,28 @@
                 rel="noopener noreferrer"
                 aria-label="Código de NutriCheck"
               >
-                CÓDIGO ↗
+                CÓDIGO
               </a>
             </div>
           </article>
 
           <article class="project-card">
             <span>03 / WEB APP</span>
+
+            <a
+              class="project-shot"
+              href="https://ilopezgonzalez.github.io/PersonalWallet/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="img/proyectos/personalwallet.jpg"
+                alt="Resumen de ingresos, gastos y balance en PersonalWallet"
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+            </a>
 
             <h3>PersonalWallet<span>.</span></h3>
 
@@ -584,6 +824,55 @@
               <span>CHART.JS</span>
             </div>
 
+            <details class="project-details">
+              <summary>DETALLES TÉCNICOS</summary>
+
+              <h4>Organización</h4>
+              <ul>
+                <li>
+                  Componentes Angular independientes e interfaces TypeScript
+                  para los movimientos.
+                </li>
+                <li>
+                  Totales, balance y presupuesto se calculan a partir de la
+                  lista de movimientos, sin guardarse aparte.
+                </li>
+              </ul>
+
+              <h4>Funcionalidad</h4>
+              <ul>
+                <li>
+                  Búsqueda que ignora tildes y mayúsculas, combinada con filtro
+                  y orden.
+                </li>
+                <li>
+                  Edición en la propia fila, con validación, y borrado que se
+                  puede deshacer.
+                </li>
+                <li>Aviso de presupuesto al llegar al 75 % y al superarlo.</li>
+              </ul>
+
+              <h4>Gráficas</h4>
+              <ul>
+                <li>
+                  Gráficos de barras y circular con Chart.js, que se redibujan
+                  al cambiar de tema.
+                </li>
+                <li>
+                  Total en el centro del gráfico circular mediante un plugin
+                  propio.
+                </li>
+              </ul>
+
+              <h4>Alcance</h4>
+              <ul>
+                <li>
+                  Es una demo sin persistencia: al recargar vuelven los datos de
+                  ejemplo.
+                </li>
+              </ul>
+            </details>
+
             <div class="project-links">
               <a
                 href="https://ilopezgonzalez.github.io/PersonalWallet/"
@@ -591,7 +880,7 @@
                 rel="noopener noreferrer"
                 aria-label="Demo de PersonalWallet"
               >
-                VER DEMO ↗
+                VER DEMO
               </a>
 
               <a
@@ -600,7 +889,7 @@
                 rel="noopener noreferrer"
                 aria-label="Código de PersonalWallet"
               >
-                CÓDIGO ↗
+                CÓDIGO
               </a>
             </div>
           </article>
@@ -610,7 +899,7 @@
       <!-- CONTACT -->
       <section class="contact" id="contact">
         <div class="section-heading">
-          <p>GET IN TOUCH</p>
+          <p>ES HORA DE HACERLO REALIDAD</p>
           <h2>CONTACT<span>.</span></h2>
         </div>
 
@@ -621,8 +910,8 @@
             </p>
 
             <h3>
-              LET'S BUILD<br />
-              SOMETHING<span>.</span>
+              LET'S MAKE<br />
+              SOMETHING GREAT<span>.</span>
             </h3>
 
             <p>
@@ -631,7 +920,7 @@
             </p>
 
             <a href="mailto:ilopezgonzalez.dev@gmail.com" class="contact-email">
-              ilopezgonzalez.dev@gmail.com ↗
+              ilopezgonzalez.dev@gmail.com
             </a>
           </div>
 
@@ -642,18 +931,37 @@
               rel="noopener noreferrer"
               class="contact-link"
             >
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/github/github-original.svg"
+                alt=""
+              />
               <span>GITHUB</span>
-              <span>↗</span>
             </a>
 
             <a
-              href="https://www.linkedin.com/in/ilopezgonzalezdev"
+              href="https://es.linkedin.com/in/jose-ignacio-lopez-gonzalez-09454642"
               target="_blank"
               rel="noopener noreferrer"
               class="contact-link"
             >
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg"
+                alt=""
+              />
               <span>LINKEDIN</span>
-              <span>↗</span>
+            </a>
+
+            <a href="docs/CV-Ignacio-Lopez.pdf" class="contact-link" download>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M12 3v12M7 10l5 5 5-5M4 21h16" />
+              </svg>
+              <span>DESCARGAR CV</span>
             </a>
           </div>
         </div>
