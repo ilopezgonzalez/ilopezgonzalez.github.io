@@ -31,7 +31,7 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <link rel="stylesheet" href="css/styles.css?v=28" />
+    <link rel="stylesheet" href="css/styles.css?v=38" />
   </head>
 
   <body>
@@ -443,54 +443,63 @@
                 <!-- ¡¡¡ADEMAS SE TIENE QUE AÑADIR UN PUNTO DEBAJO (LIN:407) DEL TLF POR CADA UNA NUEVA!!!-->
                 <img
                   src="img/micartasegura/pantalla-principal.png?v=2"
+                  data-caption="Inicio: consulta libre o acceso para restaurantes."
                   alt="Pantalla principal de MiCartaSegura"
                   class="carousel-image active"
                 />
 
                 <img
                   src="img/micartasegura/acceso-restaurante.png?v=2"
+                  data-caption="Cada restaurante entra con su propia cuenta."
                   alt="Acceso a restaurantes en MiCartaSegura"
                   class="carousel-image"
                 />
 
                 <img
                   src="img/micartasegura/gestion-restaurante.png?v=2"
+                  data-caption="El restaurante gestiona su carta y la disponibilidad de cada plato."
                   alt="Área de gestión de restaurantes en MiCartaSegura"
                   class="carousel-image"
                 />
 
                 <img
                   src="img/micartasegura/nuevo-plato.png?v=2"
+                  data-caption="Alta de un plato con categoría, precio y alérgenos."
                   alt="Creación de nuevo plato de restaurante"
                   class="carousel-image"
                 />
 
                 <img
                   src="img/micartasegura/modificar-plato.png?v=2"
+                  data-caption="Edición de un plato ya creado."
                   alt="Modificación de plato ya creado"
                   class="carousel-image"
                 />
 
                 <img
                   src="img/micartasegura/filtro-comunidad.png?v=2"
+                  data-caption="Restaurantes filtrados por comunidad autónoma."
                   alt="Selección de Comunidad Autónoma"
                   class="carousel-image"
                 />
 
                 <img
                   src="img/micartasegura/vista-restaurante.png?v=2"
+                  data-caption="Carta del restaurante, con los alérgenos de cada plato."
                   alt="Vista de platos de cada restaurante"
                   class="carousel-image"
                 />
 
                 <img
                   src="img/micartasegura/filtrar-alergias.png?v=2"
+                  data-caption="El cliente marca los alérgenos que quiere evitar."
                   alt="Filtrado de alérgenos"
                   class="carousel-image"
                 />
 
                 <img
                   src="img/micartasegura/resultado-filtrado.png?v=2"
+                  data-caption="Se ocultan los platos que contienen esos alérgenos."
                   alt="Resultado tras filtrar alérgenos"
                   class="carousel-image"
                 />
@@ -505,6 +514,10 @@
               &#10095;
             </button>
           </div>
+
+          <p class="carousel-caption" aria-live="polite">
+            Inicio: consulta libre o acceso para restaurantes.
+          </p>
 
           <!-- CAROUSEL INDICATORS -->
           <div class="carousel-indicators">
@@ -572,13 +585,21 @@
 
             <h3>MiCartaSegura<span>.</span></h3>
 
-            <p>Una solución para comer con mayor seguridad.</p>
+            <p class="project-headline">Elige tu plato con menos dudas.</p>
+
+            <p class="project-author">Idea, diseño y desarrollo propios</p>
 
             <p>
               Aplicación Android que permite gestionar alergias e intolerancias
               alimentarias y filtrar platos de restaurantes según las
               necesidades del usuario.
             </p>
+
+            <ol class="project-steps" aria-label="Cómo funciona">
+              <li><span>01</span> Elige un restaurante</li>
+              <li><span>02</span> Marca tus alergias</li>
+              <li><span>03</span> Consulta los platos</li>
+            </ol>
 
             <p class="project-degree">
               Proyecto de Fin de CFGS – Desarrollo de Aplicaciones
@@ -599,9 +620,6 @@
               <div>
                 <h4>Alcance</h4>
                 <ul>
-                  <li>
-                    Proyecto individual: idea, justificación y desarrollo.
-                  </li>
                   <li>Código privado.</li>
                 </ul>
               </div>
@@ -985,6 +1003,19 @@
       <p>© 2026 JOSÉ IGNACIO LÓPEZ</p>
     </footer>
 
-    <script src="js/script.js?v=3"></script>
+    <!-- VOLVER ARRIBA (solo móvil) -->
+    <a href="#" class="back-to-top" aria-label="Volver arriba">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        aria-hidden="true"
+      >
+        <path d="M12 20V4M5 11l7-7 7 7" />
+      </svg>
+    </a>
+
+    <script src="js/script.js?v=12"></script>
   </body>
 </html>
